@@ -55,3 +55,13 @@ bool InputHandler::ValidateInput(string_view input, InputCondition condition) {
 
     return true;
 }
+
+string InputHandler::CheckInput(string_view input) {
+    string str;
+    for(vector<string_view>::iterator it = this->allowed_inputs.begin(); it != this->allowed_inputs.end(); it++) {
+        if(*it == input) {
+            return string {input};
+        }
+    }
+    return "no match";
+}

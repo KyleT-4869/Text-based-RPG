@@ -27,4 +27,5 @@ class InputHandler {
         string_view GetPrompt();
         vector<string_view> GetAllowedInput();
         bool ValidateInput(string_view input, InputCondition condition);
+        string CheckInput(string_view input);
 };

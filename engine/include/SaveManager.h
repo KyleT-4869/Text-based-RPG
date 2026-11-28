@@ -1,6 +1,11 @@
 #pragma once
+#include <string>
+
+using string = std::string;
 
 namespace SaveManager {
-    void Save();
-    void Load();
+    template<typename T>
+    void Save(T obj);
+
+    string Load(const char *file_name);
 };
