@@ -1,8 +1,6 @@
 #include "../include/Print.h"
 #include <iostream>
 
-Print::Print() {}
-
 void Print::PrintArrow() {
     std::cout << "> " ;
 }

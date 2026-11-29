@@ -3,10 +3,7 @@
 
 using string_view = std::string_view;
 
-class Print {
-    public:
-        Print();
-        void PrintArrow();
-        void PrintContent(string_view content);
-    
+namespace Print {
+    void PrintArrow();
+    void PrintContent(string_view content);
 };
